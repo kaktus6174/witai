@@ -164,7 +164,16 @@ header {
 #footer-like-thing-but-its-not-footer {
     background-color: #ba7bfe;
     padding: 50px 20px 50px 20px;
+    height: 20vh;
+    display: flex;
+    flex-direction: row;
 }
 main section {
     margin-block: 30px;
 }
+
+#more-ppl {
+    height: 100%;
+    margin-left:auto;
+}
+
