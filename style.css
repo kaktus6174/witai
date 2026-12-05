@@ -115,9 +115,23 @@ header {
         "bottom bottom box3";
 }
 
-#leritlyughseriu * {
+#up-mid-to-right, #bottom-left-to-mid {
     display: flex;
     flex-direction: row;
+    align-items: center;
+}
+
+#up-mid-to-right p, #bottom-left-to-mid p {
+    flex: 1;
+    min-width: 0;
+}
+
+#phones, #person {
+    width: 200px;
+    height: 100%;
+    object-fit: contain;
+    margin-left: auto;
+    flex-shrink: 0;
 }
 
 #left-up-to-mid {
@@ -172,7 +186,7 @@ main section {
     margin-block: 30px;
 }
 
-#more-ppl {
+#img-w-more-ppl {
     height: 100%;
     margin-left:auto;
 }
