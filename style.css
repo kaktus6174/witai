@@ -83,10 +83,12 @@ header {
 
 #ms1d1-l {
     background-color: #e4c9fe;
+    margin: 5px;
 }
 
 #ms1d1-r {
     background-color: #ededed;
+    margin: 5px;
 }
 
 #ms1d1-l, #ms1d1-r {
