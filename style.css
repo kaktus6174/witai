@@ -32,33 +32,40 @@ header {
     grid-template-columns: 1fr;
     grid-template-rows: 2fr;
     width: 100%;
+    font-weight: bold;
 }
 
 #top-header {
     background-color: #ba7bfe;
     width: 100%;
+    height: 40vh;
+    margin: 5px;
 }
 
 #bottom-header {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
     width: 100%;
+    
 }
 
 /* bottom header  */
 #bh-l {
     background-color: #d9c1f5;
+    margin: 5px;
 }
 
 #bh-c {
     background-color: #f0f0f0;
-    height: 120%;
+    margin: 5px 5px 0 5px;
+    height: 140%;
     position: relative;
-    top: -20%;
+    top: -47%;
 }
 
 #bh-r {
     background-color: #dcf47a;
+    margin: 5px;
 }
 
 /* main  */
