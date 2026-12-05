@@ -64,7 +64,7 @@ header {
 /* main  */
 #ms1d1 {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 2fr;
 }
 
 #ms1d1-l {
