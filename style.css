@@ -89,10 +89,17 @@ header {
 #ms1d1-r {
     background-color: #ededed;
     margin: 5px;
+    display: flex;
+    flex-direction: row;
 }
 
 #ms1d1-l, #ms1d1-r {
     height: 30vh;
+}
+
+#img-w-rockett {
+    height: 100%;
+    margin-left: auto;
 }
 
 #leritlyughseriu {
@@ -108,8 +115,14 @@ header {
         "bottom bottom box3";
 }
 
+#leritlyughseriu * {
+    display: flex;
+    flex-direction: row;
+}
+
 #left-up-to-mid {
     grid-area: left;
+    flex-direction: column;
 }
 
 #up-mid-to-right {
@@ -136,6 +149,15 @@ header {
 
 #left-up-to-mid, #up-mid-to-right, #random-box-1, #random-box-2 {
     background-color: #ededed;
+}
+
+#sm-apps, #phones, #person {
+    height: 100%;
+    width: 200px;
+}
+
+#phones, #person {
+    margin-left: auto;
 }
 
 
